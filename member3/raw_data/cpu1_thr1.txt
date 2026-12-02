@@ -1,0 +1,24 @@
+=== trial 1 ===
+matrix_size=1536
+threads=1
+checksum=b93dafc2091a2325
+elapsed_s=1.181405
+cpu_s=1.154312
+voluntary_switches=0
+involuntary_switches=132
+=== trial 2 ===
+matrix_size=1536
+threads=1
+checksum=b93dafc2091a2325
+elapsed_s=1.097693
+cpu_s=1.086451
+voluntary_switches=0
+involuntary_switches=105
+=== trial 3 ===
+matrix_size=1536
+threads=1
+checksum=b93dafc2091a2325
+elapsed_s=1.108992
+cpu_s=1.098453
+voluntary_switches=0
+involuntary_switches=56
