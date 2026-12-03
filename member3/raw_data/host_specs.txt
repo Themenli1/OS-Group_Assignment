@@ -1,0 +1,33 @@
+============================================================
+Lab 4 - Member 3 Host & VM Baseline Info
+Timestamp: 2026-12-02T10:21:43.9656917+07:00
+============================================================
+
+=== CPU (Win32_Processor) ===
+Name                      : Intel(R) Core(TM) i7-14650HX
+NumberOfCores             : 16
+NumberOfLogicalProcessors : 24
+MaxClockSpeed (MHz)       : 2200
+VirtualizationFirmware    : False
+
+=== OS & Memory (Win32_OperatingSystem) ===
+Caption         : Microsoft Windows 11 Pro
+Version         : 10.0.26300
+Total RAM (GB)  : 15.78
+Free RAM (GB)   : 6.42
+
+=== Power & Battery ===
+Battery: L23X4PK5 | AC Online / Charging (2) | ChargeRemaining=76%
+Active Power Scheme: Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)
+
+=== VMware Workstation ===
+vmware.exe ProductVersion: 26.0.1 build-25688693
+
+=== VM Config (D:\Nguyen Hoang Son\Documents\Virtual Machines\OS\OS.vmx) ===
+displayName = "OS"
+guestOS = "ubuntu-64"
+numvcpus = "2"
+cpuid.coresPerSocket = "1"
+vcpu.hotadd = "TRUE"
+memsize = "6144"
+guestInfo.detailed.data = "architecture='X86' bitness='64' distroAddlVersion='26.04.1 LTS (Resolute Raccoon)' distroName='Ubuntu' distroVersion='26.04' familyName='Linux' kernelVersion='7.0.0-44-generic' prettyName='Ubuntu 26.04.1 LTS'"
